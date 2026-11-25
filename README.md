@@ -135,3 +135,13 @@ not upload or verify S3. Do not use `--delete` or wrap releases in ZIP/TAR archi
 
 [LICENSE](LICENSE) covers code only. Data retains its per-recipe license; cite the
 original papers and datasets, and ConfUSIus when using its tooling.
+
+## Bucket listing
+
+Explore the [bucket listing](https://confusius-datasets.s3.amazonaws.com/index.html).
+This is done using the `index.html` file from
+https://github.com/awslabs/aws-js-s3-explorer:
+
+```
+aws s3 cp index_from_aws_js_s3_explorer.html s3://confusius-datasets/index.html --content-type text/html
+```
