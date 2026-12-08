@@ -139,9 +139,11 @@ original papers and datasets, and ConfUSIus when using its tooling.
 ## Bucket listing
 
 Explore the [bucket listing](https://confusius-datasets.s3.amazonaws.com/index.html).
-This is done using the `index.html` file from
-https://github.com/awslabs/aws-js-s3-explorer:
+The page is [`index.html`](index.html): a single dependency-free file, styled after the
+[ConfUSIus documentation](https://confusius.tools), that reads the public bucket
+listing directly. To preview a change, open the file in a browser; it lists the live
+bucket. Then upload it:
 
-```
-aws s3 cp index_from_aws_js_s3_explorer.html s3://confusius-datasets/index.html --content-type text/html
+```bash
+aws s3 cp index.html s3://confusius-datasets/index.html --content-type text/html
 ```
